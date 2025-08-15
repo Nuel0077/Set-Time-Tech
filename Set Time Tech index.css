@@ -1,0 +1,651 @@
+*
+.box {
+    width: 1330px;
+    height: 70px;
+    background-color: aqua;
+    position: fixed;
+    z-index: 1;
+}
+.reg {
+    margin-left: 1180px;
+    margin-top: 16px;
+    border: 2px solid yellow;
+    padding: 10px;
+    padding-left: 20px;
+    background-color: aqua;
+    padding-right: 20px;
+    color: darkblue;
+    font-weight: bold;
+    border-radius: 5px;
+}
+button:hover {
+    background-color: white;
+    transform: scale(1.1);
+    transition: 1s ease;
+    cursor: pointer;
+}
+.log {
+    position: absolute;
+    margin-left: -200px;
+    top: 17px;
+    border: 2px solid yellow;
+    padding: 10px;
+    padding-left: 20px;
+    background-color: aqua;
+    padding-right: 20px;
+    color: darkblue;
+    font-weight: bold;
+    border-radius: 5px;
+}
+.nav {
+    list-style: none;
+    display: flex;
+    gap: 70px;
+    font-size: 15px;
+    color: darkblue;
+    margin-top: -27px;
+    margin-left: 500px;
+    cursor: pointer;
+}
+.hm:hover {
+    text-decoration: underline;
+    color: purple;
+    transform: scale(1.1);
+    transition: 1s ease;
+}
+.ab:hover {
+    text-decoration: underline;
+    color: purple;
+    transform: scale(1.1);
+    transition: 1s ease;
+}
+.cour:hover {
+    text-decoration: underline;
+    color: purple;
+    transform: scale(1.1);
+    transition: 1s ease;
+}
+.blg:hover {
+    text-decoration: underline;
+    color: purple;
+    transform: scale(1.1);
+    transition: 1s ease;
+}
+.con:hover {
+    text-decoration: underline;
+    color: purple;
+    transform: scale(1.1);
+    transition: 1s ease;
+}
+.STT {
+    height: 40px;
+    color: darkblue;
+    font-size: 30px;
+    margin-top: -25px;
+    margin-left: 150px;
+}
+.edu {
+    width: 60px;
+    margin-top: -100px;
+    margin-left: 30px;
+}
+.techguys {
+    width: 1330px;
+    height: 520px;
+    margin-top: 70px;
+}
+.STH {
+    list-style: none;
+    margin-top: -300px;
+    margin-left: 100px;
+}
+.Sta {
+    font-size: 30px;
+    color: white;
+}
+.home {
+    color: white;
+}
+.courses {
+    color: orange;
+}
+.menubox {
+    position: absolute;
+    width: 1150px;
+    border-radius: 50px;
+    height: 55px;
+    border: 1px solid black;
+    margin-top: 250px;
+    margin-left: 90px;
+}
+.searchbar {
+    width: 30.7px;
+    margin-bottom: -27px;
+    background-color: blue;
+    margin-left: 1070px;
+    border-radius: 2px;
+    cursor: pointer;
+}
+.input1 {
+    margin-left: 890px;
+    margin-top: -50px;
+    height: 20px;
+    border: none;
+}
+.input2 {
+    margin-top: -21.7px;
+    height: 26px;
+    width: 170px;
+    margin-left: 350px;
+    border: none;
+    cursor: pointer;
+}
+.shr {
+    list-style: none;
+    margin-top: -25px;
+    margin-left: 90px;
+}
+.menu {
+    width: 20px;
+    margin-top: -13px;
+    margin-left: 25px;
+}
+.comp {
+    margin-top: 70px;
+}
+.tev {
+    height: 185px;
+    width: 271px;
+    margin-left: 18px;
+}
+.tec {
+    height: 185px;
+    width: 271px;
+    margin-left: 20px;
+}
+.guylap {
+    height: 185px;
+    width: 271px;
+    margin-left: 13px;
+}
+.div1 {
+    width: 270px;
+    height: 200px;
+    background-color: gainsboro;
+    box-shadow: 3px 3px 3px black;
+    margin-top: -7px;
+}
+.bfs {
+    list-style: none;
+    color: darkblue;
+    font-weight: bold;
+    line-height: 1.5;
+    text-align: left;
+    padding-top: 15px;
+    padding-left: 30px;
+}
+.user {
+    width: 20px;
+    padding-top: 10px;
+    padding-left: 30px;
+}
+.mrf {
+    list-style: none;
+    font-size: 15px;
+    padding-left: 50px;
+    margin-top: -22px;
+}
+.lorem {
+    list-style: none;
+    padding-left: 33px;
+    padding-top: 17px;
+}
+.div2 {
+    width: 271px;
+    height: 200px;
+    margin-left: 292px;
+    background-color: gainsboro;
+    box-shadow: 3px 3px 3px black;
+    margin-top: -198px;
+}
+.div3 {
+    width: 271px;
+    height: 200px;
+    margin-left: 587px;
+    background-color: gainsboro;
+    box-shadow: 3px 3px 3px black;
+    margin-top: -200px;
+}
+.div4 {
+    width: 271px;
+    height: 200px;
+    margin-left: 875px;
+    background-color: gainsboro;
+    box-shadow: 3px 3px 3px black;
+    margin-top: -200px;
+}
+.guy {
+    margin-top: 70px;
+}
+.guy:hover {
+    transform: scale(1.1);
+    transition: 1s ease-in-out;
+}
+.boxb {
+    width: 200px;
+    height: 230px;
+    background-color: gainsboro;
+    margin-left: 700px;
+    margin-top: -290px;
+}
+.price {
+    list-style: none;
+    padding-left: 30px;
+    font-size: 30px;
+    padding-top: 20px;
+    color: darkblue;
+}
+.yel {
+    width: 50px;
+    height: 3px;
+    border-radius: 20px;
+    background-color: yellow;
+    margin-left: 30px;
+}
+.oneth {
+    list-style: none;
+    color: darkblue;
+    font-size: 30px;
+    padding-top: 35px;
+    padding-left: 30px;
+}
+.buttn {
+    color: darkblue;
+    background-color: yellow;
+    border: none;
+    margin-left: 30px;
+    font-weight: bold;
+    margin-top: 35px;
+    padding: 20px;
+    border-radius: 50px;
+}
+.overview {
+    position: absolute;
+    margin-top: 130px;
+    width: 150px;
+    height: 60px;
+    background-color: darkblue;
+}
+.over {
+    list-style: none;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    padding: 17px;
+}
+.over:hover {
+    transition: 1s ease;
+    color: yellow;
+    transform: scale(1.1);
+}
+.cull {
+    position: absolute;
+    width: 150px;
+    height: 60px;
+    margin-left: 150px;
+    margin-top: 130px;
+    background-color: wheat;
+}
+.curr {
+    list-style: none;
+    color: darkblue;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    padding: 17px;
+}
+.curr:hover {
+    transition: 1s ease;
+    color: purple;
+    transform: scale(1.1);
+}
+.inst {
+    position: absolute;
+    width: 150px;
+    height: 60px;
+    background-color: darkblue;
+    margin-left: 300px;
+    margin-top: 130px;
+}
+.ins {
+    list-style: none;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    padding: 17px;
+}
+.ins:hover {
+    transition: 1s ease;
+    color: yellow;
+    transform: scale(1.1);
+}
+.revw {
+    position: absolute;
+    width: 150px;
+    height: 60px;
+    background-color: wheat;
+    margin-left: 450px;
+    margin-top: 130px;
+}
+.rev {
+    list-style: none;
+    color: darkblue;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    padding: 17px;
+}
+.rev:hover {
+    transition: 1s ease;
+    color: purple;
+    transform: scale(1.1);
+}
+.divv {
+    position: absolute;
+    width: 230px;
+    height: 30px;
+    margin-top: 230px;
+}
+.yes {
+    width: 50px;
+}
+.ima {
+    list-style: none;
+    font-size: 20px;
+    margin-top: -28px;
+    font-weight: bold;
+    padding-left: 50px;
+}
+.divv1 {
+    position: absolute;
+    width: 160px;
+    height: 30px;
+    margin-top: 230px;
+    margin-left: 250px;
+}
+.divv2 {
+    position: absolute;
+    width: 170px;
+    height: 30px;
+    margin-top: 230px;
+    margin-left: 430px;
+}
+.divv3 {
+    position: absolute;
+    width: 240px;
+    height: 30px;
+    margin-top: 280px;
+}
+.cat {
+    width: 700px;
+    height: 400px;
+    margin-top: 350px;
+}
+.cpwd {
+    list-style: none;
+    font-size: 20px;
+    font-weight: bold;
+}
+.line {
+    width: 650px;
+    height: 1px;
+    background-color: black;
+    margin-top: 20px;
+}
+.lorip {
+    list-style: none;
+    padding-top: 20px;
+}
+.lorm {
+    list-style: none;
+}
+.cmpp {
+    margin-top: 50px;
+    width: 1330px;
+    height: 700px;
+    margin-left: -90px;
+}
+.all {
+    list-style: none;
+    margin-top: -550px;
+    font-size: 30px;
+    color: yellow;
+    text-align: center;
+    font-weight: bold;
+}
+.sta {
+    list-style: none;
+    margin-top: 100px;
+    font-size: 27px;
+    color: orange;
+    font-weight: bold
+}
+.ec {
+    list-style: none;
+    margin-top: -30px;
+    font-size: 27px;
+    margin-left: 290px;
+    color: orange;
+    font-weight: bold
+}
+.cus {
+    list-style: none;
+    margin-top: -30px;
+    font-size: 27px;
+    margin-left: 545px;
+    color: orange;
+    font-weight: bold
+}
+.nlt {
+    list-style: none;
+    margin-top: -30px;
+    font-size: 27px;
+    margin-left: 900px;
+    color: orange;
+    font-weight: bold
+}
+.lipo {
+    width: 250px;
+    list-style: none;
+    color: white;
+    margin-top: 50px;
+}
+.fb {
+    position: absolute;
+    margin-top: 12px;
+    cursor: pointer;
+}
+.fb:hover {
+    transform: scale(1.4);
+    transition: 1s ease;
+}
+.x {
+   position: absolute;
+   margin-top: 8px;
+   margin-left: 30px;
+   cursor: pointer;
+}
+.x:hover {
+    transform: scale(1.4);
+    transition: 1s ease;
+}
+.ig {
+    position: absolute;
+    margin-left: 86px;
+    margin-top: 12px;
+}
+.ig:hover {
+    transform: scale(1.4);
+    transition: 1s ease;
+    cursor: pointer;
+}
+.pin {
+    position: absolute;
+    margin-left: 130px;
+    cursor: pointer;
+    margin-top: 13px;
+}
+.pin:hover {
+    transform: scale(1.4);
+    transition: 1s ease;
+}
+.link {
+    position: absolute;
+    margin-left: 170px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+.link:hover {
+    transform: scale(1.4);
+    transition: 1s ease;
+}
+.span {
+    position: absolute;
+    list-style: none;
+    margin-left: 290px;
+    margin-top: -125px;
+    cursor: pointer;
+    color: white;
+    line-height: 2;
+}
+.uiux:hover {
+    transform: scale(1.1);
+    transition: 1s ease;
+    text-decoration: underline;
+}
+.da:hover {
+    transform: scale(1.1);
+    transition: 1s ease;
+    text-decoration: underline;
+}
+.bd:hover {
+    transform: scale(1.1);
+    transition: 1s ease;
+    text-decoration: underline;
+}
+.fd:hover {
+    transform: scale(1.1);
+    transition: 1s ease;
+    text-decoration: underline;
+}
+.fsp:hover {
+    transform: scale(1.1);
+    transition: 1s ease;
+    text-decoration: underline;
+}
+.san {
+    position: absolute;
+    cursor: pointer;
+    list-style: none;
+    margin-top: -125px;
+    margin-left: 550px;
+    color: white;
+    line-height: 2;
+}
+.call:hover {
+    transform: scale(1.1);
+    transition: 1s ease;
+    text-decoration: underline;
+}
+.mail:hover {
+    transform: scale(1.1);
+    transition: 1s ease;
+    text-decoration: underline;
+}
+.loc:hover {
+    transform: scale(1.1);
+    transition: 1s ease;
+    text-decoration: underline;
+}
+.phone {
+    position: absolute;
+    margin-left: 610px;
+    margin-top: -117px;
+}
+.email {
+    position: absolute;
+    margin-left: 615px;
+    margin-top: -83px;
+}
+.loct {
+    position: absolute;
+    margin-left: 615px;
+    margin-top: -52px;
+}
+.numb {
+    position: absolute;
+    list-style: none;
+    margin-left: 650px;
+    color: white;
+    margin-top: -118px;
+}
+.settime {
+    position: absolute;
+    list-style: none;
+    margin-left: 635px;
+    color: white;
+    margin-top: -87px;
+}
+.dat {
+    list-style: none;
+    margin-left: 635px;
+    color: white;
+    margin-top: -60px;
+}
+.pell {
+    list-style: none;
+    margin-left: 900px;
+    color: white;
+    margin-top: -97px;
+}
+.boxx {
+    position: absolute;
+    margin-left: 900px;
+    margin-top: 20px;
+    width: 200px;
+    border: 3px solid yellow;
+    height: 35px;
+    border-radius: 5px;
+}
+.emus {
+    list-style: none;
+    margin-left: 920px;
+    color: white;
+    margin-top: 32px;
+}
+.emnn {
+    margin-top: 50px;
+    margin-left: 900px;
+    padding: 15px;
+    border-radius: 10px;
+    color: darkblue;
+    font-weight: bold;
+    background-color: yellow;
+    border: none;
+}
+.linee {
+    position: absolute;
+    margin-left: -90px;
+    margin-top: 70px;
+    width: 1330px;
+    height: 3px;
+    background-color: white;
+}
+.cpy {
+    list-style: none;
+    margin-left: 360px;
+    color: darkblue;
+    margin-top: 95px;
+}
